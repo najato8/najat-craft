@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Najat · crochet fait main</title>
+<meta name="description" content="Accessoires en crochet faits main au Maroc : serre-têtes, chouchous et marque-pages au style conte de fées. Commande par message sur Instagram.">
+<meta name="theme-color" content="#fdeef2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<!-- Aperçu quand on partage le lien (Instagram, WhatsApp...) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Najat · crochet fait main">
+<meta property="og:description" content="Serre-têtes, chouchous et marque-pages en crochet, faits main au Maroc.">
+<meta property="og:image" content="https://najato8.github.io/najat-craft/img/apercu.jpg">
+<meta property="og:url" content="https://najato8.github.io/najat-craft/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,500&family=Nunito:wght@400;600;700&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Najat<small data-t="tag">crochet fait main</small></a>
+    <div class="links">
+      <a href="#creations" data-t="nWork">Créations</a>
+      <a href="#commander" data-t="nOrder">Commander</a>
+      <a href="#apropos" data-t="nAbout">À propos</a>
+    </div>
+    <button id="lang" type="button" data-t="lang">العربية</button>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="where" data-t="where">Crochet fait main · Maroc</p>
+      <h1 data-t="hTitle">Des accessoires en crochet, faits main pour toi</h1>
+      <p class="lead" data-t="hText">Serre-têtes, chouchous et marque-pages au style conte de fées. Chaque pièce est unique, et je peux la faire dans tes couleurs.</p>
+      <div class="cta">
+        <a class="btn main" href="https://ig.me/m/najat.craft" data-t="ctaOrder">Commander sur Instagram</a>
+        <a class="btn ghost" href="#creations" data-t="ctaSee">Voir les créations</a>
+      </div>
+    </div>
+    <div class="pics">
+      <img class="big" src="img/marque-page.webp" width="1122" height="1402" alt="Marque-page en crochet rose et blanc posé sur un livre ouvert" data-alt="altHero">
+      <img class="round" src="img/serre-tete.jpg" width="470" height="648" alt="Serre-tête en crochet à fleurs framboise porté dans les cheveux" data-alt="altRound">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="creations">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <h2 data-t="wTitle">Mes créations</h2>
+          <p data-t="wText">Toutes faites à la main, maille par maille.</p>
+        </div>
+        <div class="chips" id="chips">
+          <button type="button" data-f="all" aria-pressed="true" data-t="fAll">Tout</button>
+          <button type="button" data-f="hair" aria-pressed="false" data-t="fHair">Cheveux</button>
+          <button type="button" data-f="read" aria-pressed="false" data-t="fRead">Lecture</button>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="band custom" id="commander">
+    <div class="wrap">
+      <div>
+        <h2 data-t="cTitle">Sur mesure, dans tes couleurs</h2>
+        <p data-t="cText">Tu aimes un modèle, mais dans une autre couleur ? Choisis parmi mes fils, ou propose la tienne.</p>
+        <div class="colors" id="colors"></div>
+      </div>
+      <div>
+        <h2 class="steps-title" data-t="sTitle">Comment commander</h2>
+        <ol class="steps">
+          <li><b data-t="s1">Choisis une pièce</b><span data-t="s1d">Dans mes créations, ou une idée à toi.</span></li>
+          <li><b data-t="s2">Envoie-moi un message</b><span data-t="s2d">Sur Instagram, avec le modèle et tes couleurs.</span></li>
+          <li><b data-t="s3">Je la crochète pour toi</b><span data-t="s3d">On se met d'accord sur le prix, le délai et l'envoi.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="band about" id="apropos">
+    <div class="wrap">
+      <img src="img/serre-tete-2.jpg" width="776" height="710" loading="lazy" alt="Fleurs en crochet framboise et blanches, pelotes de laine sur une table en bois" data-alt="altAbout">
+      <div>
+        <h2 data-t="aTitle">Bonjour, moi c'est Najat</h2>
+        <p data-t="aText">Je crochète chaque pièce à la main, au Maroc. J'aime les couleurs douces, les fleurs et les petits nœuds : ces détails qui rendent une coiffure ou un livre un peu magique.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="band">
+  <a class="logo" href="#top">Najat</a>
+  <p data-t="fLine">Crochet fait main au Maroc · Commande en message privé</p>
+  <a class="btn main" href="https://www.instagram.com/najat.craft/">@najat.craft</a>
+  <p class="small">© <span id="year">2026</span> Najat · najat.craft</p>
+</footer>
+
+<script src="js/creations.js"></script>
+<script src="js/translations.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
